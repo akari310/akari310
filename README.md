@@ -54,7 +54,7 @@ that reads clearly, interfaces that stay elegant, and problems worth solving.
 - Ship things end to end — front end, back end, and the pipeline behind them
 - Anime and art in my spare time
 
-**Fun fact:** anime and music is the reward after a long coding session.
+**Fun fact:** anime and music are the reward after a long coding session.
 
 ---
 
@@ -63,7 +63,7 @@ that reads clearly, interfaces that stay elegant, and problems worth solving.
 **Frontend** — HTML5 · CSS3 · JavaScript · TypeScript · React · Next.js  
 **Backend** — C++ · Node.js · Express · Python  
 **Database** — MongoDB · PostgreSQL  
-**Tooling** — Docker · Git · GitHub Actions · Jest · Cypress
+**Tooling** — Docker · Git · GitHub Actions · Playwright · Jest · Cypress
 
 <div align="center">
 
@@ -97,6 +97,7 @@ that reads clearly, interfaces that stay elegant, and problems worth solving.
 |---|---|
 | **[Vertex](https://akari310.github.io/Vertex-Site/)** | Desktop Markdown workspace for fast structured notes — dark-first UI, 7 built-in themes, offline installer, auto-update |
 | **[YouTube Ultimate Tools](https://github.com/akari310/youtube-tools)** | Userscript for YouTube and YouTube Music — downloads with in-browser tagging, WebGL Ambilight, comment translation, 20+ toggles. GPL-3.0 |
+| **[TikTok Streak Keeper](https://github.com/akari310/tiktok-streak-keeper)** | Playwright bot that keeps TikTok DM streaks alive — GitHub Actions schedule at 03:00 ICT, reorder-safe inbox traversal, Telegram/Discord alerts with failure screenshots, bilingual status dashboard |
 | **[All repositories](https://github.com/akari310?tab=repositories)** | Web apps, competitive programming solutions, and more |
 
 ---
