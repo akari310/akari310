@@ -15,7 +15,8 @@
 [Vertex](https://akari310.github.io/Vertex-Site/) ·
 [YouTube Ultimate Tools](https://github.com/akari310/youtube-tools) ·
 [TikTok Streak Keeper](https://akari310.github.io/tiktok-streak-keeper/) ·
-[Limusic iOS](https://github.com/akari310/limusic-ios)
+[Limusic iOS](https://github.com/akari310/limusic-ios) ·
+[Lossless Music](https://music.akari.nx.kg/)
 
 </div>
 
@@ -101,6 +102,7 @@ that reads clearly, interfaces that stay elegant, and problems worth solving.
 | **[YouTube Ultimate Tools](https://github.com/akari310/youtube-tools)** | Userscript for YouTube and YouTube Music — downloads with in-browser tagging, WebGL Ambilight, comment translation, 20+ toggles. GPL-3.0 |
 | **[TikTok Streak Keeper](https://github.com/akari310/tiktok-streak-keeper)** | Playwright bot that keeps TikTok DM streaks alive — GitHub Actions schedule at 03:00 ICT, reorder-safe inbox traversal, Telegram/Discord alerts with failure screenshots, bilingual status dashboard |
 | **[Limusic iOS](https://github.com/akari310/limusic-ios)** | SwiftUI & Kotlin Multiplatform YouTube Music client ported to iOS — ad-free anonymous visionOS InnerTube playback, XcodeGen & macOS CI IPA builds |
+| **[Lossless Music](https://music.akari.nx.kg/)** | Lossless FLAC web player on Cloudflare Workers & GitHub Releases — Cover Flow playlists, word-synced lyrics, Apple Music–inspired UI |
 | **[All repositories](https://github.com/akari310?tab=repositories)** | Web apps, competitive programming solutions, and more |
 
 ---
@@ -145,6 +147,7 @@ Sublime Text, VSCode, GitHub Copilot, Figma, React DevTools.
   <a href="mailto:akarimizunashi578@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20Me-c14438?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
   <a href="https://github.com/akari310"><img src="https://img.shields.io/badge/GitHub-akari310-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
   <a href="https://akari.nx.kg/"><img src="https://img.shields.io/badge/Website-akari.nx.kg-7c3aed?style=for-the-badge&logo=vercel&logoColor=white" alt="Website"></a>
+  <a href="https://music.akari.nx.kg/"><img src="https://img.shields.io/badge/Music-music.akari.nx.kg-0c1f24?style=for-the-badge&logo=applemusic&logoColor=8dc7d6" alt="Lossless Music"></a>
   <a href="https://akari310.github.io/Vertex-Site/"><img src="https://img.shields.io/badge/Vertex-Workspace-6366f1?style=for-the-badge&logo=markdown&logoColor=white" alt="Vertex"></a>
 </div>
 
