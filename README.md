@@ -13,7 +13,9 @@
 [Email](https://mail.google.com/mail/?view=cm&fs=1&to=akarimizunashi578@gmail.com) ·
 [GitHub](https://github.com/akari310) ·
 [Vertex](https://akari310.github.io/Vertex-Site/) ·
-[YouTube Ultimate Tools](https://github.com/akari310/youtube-tools)
+[YouTube Ultimate Tools](https://github.com/akari310/youtube-tools) ·
+[TikTok Streak Keeper](https://akari310.github.io/tiktok-streak-keeper/) ·
+[Limusic iOS](https://github.com/akari310/limusic-ios)
 
 </div>
 
@@ -98,6 +100,7 @@ that reads clearly, interfaces that stay elegant, and problems worth solving.
 | **[Vertex](https://akari310.github.io/Vertex-Site/)** | Desktop Markdown workspace for fast structured notes — dark-first UI, 7 built-in themes, offline installer, auto-update |
 | **[YouTube Ultimate Tools](https://github.com/akari310/youtube-tools)** | Userscript for YouTube and YouTube Music — downloads with in-browser tagging, WebGL Ambilight, comment translation, 20+ toggles. GPL-3.0 |
 | **[TikTok Streak Keeper](https://github.com/akari310/tiktok-streak-keeper)** | Playwright bot that keeps TikTok DM streaks alive — GitHub Actions schedule at 03:00 ICT, reorder-safe inbox traversal, Telegram/Discord alerts with failure screenshots, bilingual status dashboard |
+| **[Limusic iOS](https://github.com/akari310/limusic-ios)** | SwiftUI & Kotlin Multiplatform YouTube Music client ported to iOS — ad-free anonymous visionOS InnerTube playback, XcodeGen & macOS CI IPA builds |
 | **[All repositories](https://github.com/akari310?tab=repositories)** | Web apps, competitive programming solutions, and more |
 
 ---
