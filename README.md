@@ -16,7 +16,8 @@
 [YouTube Ultimate Tools](https://github.com/akari310/youtube-tools) ·
 [TikTok Streak Keeper](https://akari310.github.io/tiktok-streak-keeper/) ·
 [Limusic iOS](https://github.com/akari310/limusic-ios) ·
-[Lossless Music](https://music.akari.nx.kg/)
+[Lossless Music](https://music.akari.nx.kg/) ·
+[Mực Manga](https://read.akari.nx.kg/)
 
 </div>
 
@@ -103,6 +104,7 @@ that reads clearly, interfaces that stay elegant, and problems worth solving.
 | **[TikTok Streak Keeper](https://github.com/akari310/tiktok-streak-keeper)** | Playwright bot that keeps TikTok DM streaks alive — GitHub Actions schedule at 03:00 ICT, reorder-safe inbox traversal, Telegram/Discord alerts with failure screenshots, bilingual status dashboard |
 | **[Limusic iOS](https://github.com/akari310/limusic-ios)** | SwiftUI & Kotlin Multiplatform YouTube Music client ported to iOS — ad-free anonymous visionOS InnerTube playback, XcodeGen & macOS CI IPA builds |
 | **[Lossless Music](https://music.akari.nx.kg/)** | Lossless FLAC web player on Cloudflare Workers & GitHub Releases — Cover Flow playlists, word-synced lyrics, Apple Music–inspired UI |
+| **[Mực (Manga Reader)](https://read.akari.nx.kg/)** | Account-free manga reader on Cloudflare Pages — fast client-side chapter decoding & clean dark reading UI |
 | **[All repositories](https://github.com/akari310?tab=repositories)** | Web apps, competitive programming solutions, and more |
 
 ---
@@ -148,6 +150,7 @@ Sublime Text, VSCode, GitHub Copilot, Figma, React DevTools.
   <a href="https://github.com/akari310"><img src="https://img.shields.io/badge/GitHub-akari310-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
   <a href="https://akari.nx.kg/"><img src="https://img.shields.io/badge/Website-akari.nx.kg-7c3aed?style=for-the-badge&logo=vercel&logoColor=white" alt="Website"></a>
   <a href="https://music.akari.nx.kg/"><img src="https://img.shields.io/badge/Music-music.akari.nx.kg-0c1f24?style=for-the-badge&logo=applemusic&logoColor=8dc7d6" alt="Lossless Music"></a>
+  <a href="https://read.akari.nx.kg/"><img src="https://img.shields.io/badge/Read-read.akari.nx.kg-0b0c0f?style=for-the-badge&logo=bookstack&logoColor=ff6a45" alt="Mực Manga Reader"></a>
   <a href="https://akari310.github.io/Vertex-Site/"><img src="https://img.shields.io/badge/Vertex-Workspace-6366f1?style=for-the-badge&logo=markdown&logoColor=white" alt="Vertex"></a>
 </div>
 
